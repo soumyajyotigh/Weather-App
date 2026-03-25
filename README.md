@@ -1,3 +1,3 @@
-Built a weather forecasting app using API integration
+Developed a weather forecasting application using Python.
 
-Fetched real-time weather data and displayed temperature, humidity
+Fetched real-time weather data from API.
